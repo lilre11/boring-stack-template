@@ -10,7 +10,7 @@ not the other way around. See CLAUDE.md rule 6.
 | Navigation        | expo-router             | File-based, matches `app/` |
 | State             | Zustand                 | No boilerplate, no context wiring |
 | Local persistence | expo-sqlite              | On-device, no backend dependency for v1 |
-| Crash reporting   | sentry-expo              | Wired before feature packets (PKT-00M) |
+| Crash reporting   | @sentry/react-native     | Wired before feature packets (PKT-00M) |
 | UI components     | react-native-paper       | Material defaults, no design system to invent |
 | E2E / regression  | Maestro                 | YAML flows, one per packet |
 | Lint / format     | ESLint + Prettier        | Defaults, not edited mid-project |

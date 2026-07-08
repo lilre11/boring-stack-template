@@ -10,14 +10,17 @@ jobs:
       - run: npm ci
       - run: npx tsc --noEmit
       - run: npx eslint .
-  maestro:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 20 }
-      - run: npm ci
-      - uses: mobile-dev-inc/action-maestro-cloud@v1   # or local emulator job
-        with:
-          app-file: build/app.apk
-          workspace: flows/
+# maestro job intentionally omitted until an EAS build produces build/app.apk
+# and a Maestro Cloud API key secret is configured (see 04_AUTOMATION_SETUP.md,
+# "Later, after first ship"). A red job nobody can fix trains you to ignore CI.
+#  maestro:
+#    runs-on: ubuntu-latest
+#    steps:
+#      - uses: actions/checkout@v4
+#      - uses: actions/setup-node@v4
+#        with: { node-version: 20 }
+#      - run: npm ci
+#      - uses: mobile-dev-inc/action-maestro-cloud@v1
+#        with:
+#          app-file: build/app.apk
+#          workspace: flows/

@@ -3,10 +3,9 @@
   "version": "1.0.0",
   "main": "expo-router/entry",
   "dependencies": {
+    "@sentry/react-native": "^8.17.2",
     "expo": "~57.0.4",
-    "expo-application": "~57.0.0",
     "expo-constants": "~57.0.3",
-    "expo-device": "~57.0.0",
     "expo-linking": "~57.0.2",
     "expo-router": "~57.0.4",
     "expo-sqlite": "~57.0.0",
@@ -18,7 +17,6 @@
     "react-native-reanimated": "4.5.0",
     "react-native-safe-area-context": "~5.7.0",
     "react-native-screens": "4.25.2",
-    "sentry-expo": "^7.2.0",
     "zustand": "^5.0.14"
   },
   "devDependencies": {
