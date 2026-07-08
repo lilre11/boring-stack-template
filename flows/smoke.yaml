@@ -1,0 +1,4 @@
+appId: com.boringstack.template
+---
+- launchApp
+- assertVisible: "Boring Stack"
