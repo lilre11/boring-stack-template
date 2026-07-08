@@ -10,17 +10,9 @@ jobs:
       - run: npm ci
       - run: npx tsc --noEmit
       - run: npx eslint .
-# maestro job intentionally omitted until an EAS build produces build/app.apk
-# and a Maestro Cloud API key secret is configured (see 04_AUTOMATION_SETUP.md,
-# "Later, after first ship"). A red job nobody can fix trains you to ignore CI.
-#  maestro:
-#    runs-on: ubuntu-latest
-#    steps:
-#      - uses: actions/checkout@v4
-#      - uses: actions/setup-node@v4
-#        with: { node-version: 20 }
-#      - run: npm ci
-#      - uses: mobile-dev-inc/action-maestro-cloud@v1
-#        with:
-#          app-file: build/app.apk
-#          workspace: flows/
+
+  # Maestro job intentionally absent until an APK exists to test.
+  # Add it at OS-graduation, when EAS Build produces an artifact:
+  #   1. EAS build step (or expo run:android on an emulator-enabled runner)
+  #   2. maestro test flows/  (local runner or Maestro Cloud with API key secret)
+  # A CI job that is red on every push trains you to ignore CI. Never commit one.

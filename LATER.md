@@ -1,6 +1,6 @@
-# LATER.md — not in v1
+# LATER.md — ideas and scope that do not belong to this version
 
-Scope additions and stack requests that come up mid-project land here, not in
-the PRD and not in STACK.md. See CLAUDE.md rules 6–7.
+Rule: anything appended here is NOT discussed again until cool-down.
+Mid-project stack changes, new features, "quick" improvements → one line each, below.
 
--
+---
